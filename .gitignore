@@ -1,0 +1,12 @@
+﻿node_modules/
+dist/
+*.log
+.env
+api-config.json
+usage-cache.json
+window-config.json
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
